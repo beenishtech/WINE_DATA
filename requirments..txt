@@ -1,0 +1,9 @@
+pandas #(Data read karne ke liye)
+
+joblib #(Machine learning model ko save/load karne ke liye)
+
+scikit-learn #(Model train karne, Random Forest aur accuracy check karne ke liye - installation name scikit-learn hota hai jabke code mein sklearn likhte hain)
+
+fastapi aur uvicorn #(Website/API chalane ke liye)
+
+pydantic #(Data validate karne ke liye)
